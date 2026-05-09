@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "kernelspec": {
+      "name": "xpython",
+      "display_name": "Python 3.13 (XPython)",
+      "language": "python"
+    },
+    "language_info": {
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "version": "3.13.1"
+    }
+  },
+  "nbformat_minor": 5,
+  "nbformat": 4,
+  "cells": [
+    {
+      "id": "55a83b7c-1183-4855-8c6b-e7e8490307ed",
+      "cell_type": "code",
+      "source": "string = input(\"Enter a string: \")\ncount = 0\nfor char in string.lower():\n    if char in \"aeiou\":\n        count += 1\nprint(\"Number of vowels:\", count)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter a string:  datascience\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Number of vowels: 5\n"
+        }
+      ],
+      "execution_count": 1
+    },
+    {
+      "id": "0b6af6d9-c135-45b4-aaf7-2a48b770836e",
+      "cell_type": "code",
+      "source": "numbers = list(map(int, input(\"Enter numbers: \").split()))\nnumbers.sort() \nprint(\"Second largest number is:\", numbers[-2])",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter numbers:  15 98 37 62 94 72 89 45 63 37\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Second largest number is: 94\n"
+        }
+      ],
+      "execution_count": 2
+    },
+    {
+      "id": "528156de-4c4c-4205-9344-ac3aeaf41341",
+      "cell_type": "code",
+      "source": "numbers = list(map(int, input(\"Enter numbers: \").split()))\nunique = []\nfor no in numbers:\n    if no not in unique:\n        unique.append(no)\nprint(\"List after removing duplicates:\", unique)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter numbers:  2 8 13 15 8 63 72 97 57 29 18 49 63 9 16 29 97\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "List after removing duplicates: [2, 8, 13, 15, 63, 72, 97, 57, 29, 18, 49, 9, 16]\n"
+        }
+      ],
+      "execution_count": 3
+    },
+    {
+      "id": "69b2eed9-175b-4537-b965-41e6d5f2e97f",
+      "cell_type": "code",
+      "source": "text = input(\"Enter a string: \")\nreverse = \"\"\nfor ch in text:\n    reverse = ch + reverse\nprint(\"Reversed string is:\", reverse)\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter a string:  palindrome\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Reversed string is: emordnilap\n"
+        }
+      ],
+      "execution_count": 4
+    },
+    {
+      "id": "e6a33ca2-3c76-4830-bb2f-6c9a43f64fb1",
+      "cell_type": "code",
+      "source": "rows = int(input(\"Enter number of rows: \"))\ncolu = int(input(\"Enter number of columns: \"))\nprint(\"Enter first matrix:\")\nmatrix1 = []\nfor i in range(rows):\n    row = list(map(int, input().split()))\n    matrix1.append(row)\nprint(\"Enter second matrix:\")\nmatrix2 = []\nfor i in range(rows):\n    row = list(map(int, input().split()))\n    matrix2.append(row)\nprint(\"Sum of matrices:\")\nfor i in range(rows):\n    for j in range(colu):\n        print(matrix1[i][j] + matrix2[i][j], end=\" \")\n    print()\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter number of rows:  2\nEnter number of columns:  2\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Enter first matrix:\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": " 16 9\n 7 14\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Enter second matrix:\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": " 2 6\n 13 4\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Sum of matrices:\n18 15 \n20 18 \n"
+        }
+      ],
+      "execution_count": 5
+    },
+    {
+      "id": "21b02ef3-8ccd-4700-87fd-fdab946c391a",
+      "cell_type": "code",
+      "source": "str1 = input(\"Enter first string: \")\nstr2 = input(\"Enter second string: \")\nif sorted(str1) == sorted(str2):\n    print(\"Strings are Anagram\")\nelse:\n    print(\"Strings are Not Anagram\")",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter first string:  cat\nEnter second string:  act\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Strings are Anagram\n"
+        }
+      ],
+      "execution_count": 6
+    },
+    {
+      "id": "2dfdf3b4-862c-416a-86bd-a4105bb1bb6f",
+      "cell_type": "code",
+      "source": "n = int(input(\"Enter number of rows: \"))\nnum = 1\nfor i in range(1, n + 1):\n    for j in range(i):\n        print(num, end=\" \")\n        num += 1\n    print()",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter number of rows:  4\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "1 \n2 3 \n4 5 6 \n7 8 9 10 \n"
+        }
+      ],
+      "execution_count": 7
+    },
+    {
+      "id": "4b0cc017-4e77-4f8b-b0b0-7c42f010432b",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    }
+  ]
+}

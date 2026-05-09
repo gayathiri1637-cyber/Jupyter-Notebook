@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "kernelspec": {
+      "name": "xpython",
+      "display_name": "Python 3.13 (XPython)",
+      "language": "python"
+    },
+    "language_info": {
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "version": "3.13.1"
+    }
+  },
+  "nbformat_minor": 5,
+  "nbformat": 4,
+  "cells": [
+    {
+      "id": "ae5837c2-ef11-4014-9231-26d35f5b524c",
+      "cell_type": "code",
+      "source": "a = int(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\nc = int(input(\"Enter third number: \"))\nif a >= b and a >= c:\n    print(\"Largest Number:\", a)\nelif b >= a and b >= c:\n    print(\"Largest Number:\", b)\nelse:\n    print(\"Largest Number:\", c)\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter first number:  12\nEnter second number:  79\nEnter third number:  93\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Largest Number: 93\n"
+        }
+      ],
+      "execution_count": 1
+    },
+    {
+      "id": "9a9400f4-1d6c-4e6a-8e6b-299569511cfb",
+      "cell_type": "code",
+      "source": "a = float(input(\"Enter first number: \"))\nb = float(input(\"Enter second number: \"))\noperator = input(\"Enter operator (+, -, *, /): \")\n\nif operator == \"+\":\n    print(\"Result:\", a + b)\nelif operator == \"-\":\n    print(\"Result:\", a - b)\nelif operator == \"*\":\n    print(\"Result:\", a * b)\nelif operator == \"/\":\n    if b != 0:\n        print(\"Result:\", a / b)\n    else:\n        print(\"Cannot divide by zero\")\nelse:\n    print(\"Invalid Operator\")",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter first number:  15\nEnter second number:  8\nEnter operator (+, -, *, /):  *\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Result: 120.0\n"
+        }
+      ],
+      "execution_count": 2
+    },
+    {
+      "id": "7cf744aa-74ce-4819-9ff2-d6fc806e7abc",
+      "cell_type": "code",
+      "source": "for i in range(5, 0, -1):\n    print(\"*\" * i)\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "*****\n****\n***\n**\n*\n"
+        }
+      ],
+      "execution_count": 3
+    },
+    {
+      "id": "4e8ce794-9145-46fe-a90b-447767662df1",
+      "cell_type": "code",
+      "source": "rows = int(input(\"Enter a Number:\"))\nfor i in range(rows):\n    print(\" \" * (rows - i - 1) + \"*\" * (2 * i + 1))\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter a Number: 5\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "    *\n   ***\n  *****\n *******\n*********\n"
+        }
+      ],
+      "execution_count": 4
+    },
+    {
+      "id": "143a2a7d-3f26-43ca-9dce-9e541976f61e",
+      "cell_type": "code",
+      "source": "num = int(input(\"Enter number: \"))\ntemp = num\ndigits = len(str(num))\nsum = 0\n\nwhile temp > 0:\n    digit = temp % 10\n    sum += digit ** digits\n    temp //= 10\n\nif sum == num:\n    print(\"Armstrong number\")\nelse:\n    print(\"Not an Armstrong number\")\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter number:  852\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Not an Armstrong number\n"
+        }
+      ],
+      "execution_count": 5
+    },
+    {
+      "id": "53adc870-137b-4b1a-9c80-e4ee0e71df8b",
+      "cell_type": "code",
+      "source": "num = int(input(\"Enter number: \"))\ntemp = num\ndigits = len(str(num))\nsum = 0\n\nwhile temp > 0:\n    digit = temp % 10\n    sum += digit ** digits\n    temp //= 10\n\nif sum == num:\n    print(\"Armstrong number\")\nelse:\n    print(\"Not an Armstrong number\")\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter number:  153\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Armstrong number\n"
+        }
+      ],
+      "execution_count": 6
+    }
+  ]
+}
